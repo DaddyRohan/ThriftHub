@@ -1,0 +1,188 @@
+{
+  "" : {
+    "diagnostics" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ThriftHub-master.dia",
+    "emit-module-dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ThriftHub-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ThriftHub-master-emit-module.dia",
+    "swift-dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ThriftHub-master.swiftdeps"
+  },
+  "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/ContentView.swift" : {
+    "const-values" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Models/Order.swift" : {
+    "const-values" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/Order.swiftconstvalues",
+    "dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/Order.d",
+    "diagnostics" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/Order.dia",
+    "index-unit-output-path" : "/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/Order.o",
+    "llvm-bc" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/Order.bc",
+    "object" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/Order.o",
+    "swift-dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/Order.swiftdeps",
+    "swiftmodule" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/Order~partial.swiftmodule"
+  },
+  "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Models/Product.swift" : {
+    "const-values" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/Product.swiftconstvalues",
+    "dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/Product.d",
+    "diagnostics" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/Product.dia",
+    "index-unit-output-path" : "/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/Product.o",
+    "llvm-bc" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/Product.bc",
+    "object" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/Product.o",
+    "swift-dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/Product.swiftdeps",
+    "swiftmodule" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/Product~partial.swiftmodule"
+  },
+  "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Models/User.swift" : {
+    "const-values" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/User.swiftconstvalues",
+    "dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/User.d",
+    "diagnostics" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/User.dia",
+    "index-unit-output-path" : "/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/User.o",
+    "llvm-bc" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/User.bc",
+    "object" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/User.o",
+    "swift-dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/User.swiftdeps",
+    "swiftmodule" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/User~partial.swiftmodule"
+  },
+  "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Services/AuthService.swift" : {
+    "const-values" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/AuthService.swiftconstvalues",
+    "dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/AuthService.d",
+    "diagnostics" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/AuthService.dia",
+    "index-unit-output-path" : "/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/AuthService.o",
+    "llvm-bc" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/AuthService.bc",
+    "object" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/AuthService.o",
+    "swift-dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/AuthService.swiftdeps",
+    "swiftmodule" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/AuthService~partial.swiftmodule"
+  },
+  "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Services/ProductService.swift" : {
+    "const-values" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductService.swiftconstvalues",
+    "dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductService.d",
+    "diagnostics" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductService.dia",
+    "index-unit-output-path" : "/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductService.o",
+    "llvm-bc" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductService.bc",
+    "object" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductService.o",
+    "swift-dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductService.swiftdeps",
+    "swiftmodule" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductService~partial.swiftmodule"
+  },
+  "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/ThriftHubApp.swift" : {
+    "const-values" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ThriftHubApp.swiftconstvalues",
+    "dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ThriftHubApp.d",
+    "diagnostics" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ThriftHubApp.dia",
+    "index-unit-output-path" : "/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ThriftHubApp.o",
+    "llvm-bc" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ThriftHubApp.bc",
+    "object" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ThriftHubApp.o",
+    "swift-dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ThriftHubApp.swiftdeps",
+    "swiftmodule" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ThriftHubApp~partial.swiftmodule"
+  },
+  "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Utilities/AnimationExtensions.swift" : {
+    "const-values" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/AnimationExtensions.swiftconstvalues",
+    "dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/AnimationExtensions.d",
+    "diagnostics" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/AnimationExtensions.dia",
+    "index-unit-output-path" : "/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/AnimationExtensions.o",
+    "llvm-bc" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/AnimationExtensions.bc",
+    "object" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/AnimationExtensions.o",
+    "swift-dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/AnimationExtensions.swiftdeps",
+    "swiftmodule" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/AnimationExtensions~partial.swiftmodule"
+  },
+  "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Utilities/ColorExtensions.swift" : {
+    "const-values" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ColorExtensions.swiftconstvalues",
+    "dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ColorExtensions.d",
+    "diagnostics" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ColorExtensions.dia",
+    "index-unit-output-path" : "/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ColorExtensions.o",
+    "llvm-bc" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ColorExtensions.bc",
+    "object" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ColorExtensions.o",
+    "swift-dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ColorExtensions.swiftdeps",
+    "swiftmodule" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ColorExtensions~partial.swiftmodule"
+  },
+  "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Views/Authentication/LoginView.swift" : {
+    "const-values" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/LoginView.swiftconstvalues",
+    "dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/LoginView.d",
+    "diagnostics" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/LoginView.dia",
+    "index-unit-output-path" : "/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/LoginView.o",
+    "llvm-bc" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/LoginView.bc",
+    "object" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/LoginView.o",
+    "swift-dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/LoginView.swiftdeps",
+    "swiftmodule" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/LoginView~partial.swiftmodule"
+  },
+  "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Views/Authentication/OnboardingView.swift" : {
+    "const-values" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/OnboardingView.swiftconstvalues",
+    "dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/OnboardingView.d",
+    "diagnostics" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/OnboardingView.dia",
+    "index-unit-output-path" : "/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/OnboardingView.o",
+    "llvm-bc" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/OnboardingView.bc",
+    "object" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/OnboardingView.o",
+    "swift-dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/OnboardingView.swiftdeps",
+    "swiftmodule" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/OnboardingView~partial.swiftmodule"
+  },
+  "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Views/Components/ProductCard.swift" : {
+    "const-values" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductCard.swiftconstvalues",
+    "dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductCard.d",
+    "diagnostics" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductCard.dia",
+    "index-unit-output-path" : "/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductCard.o",
+    "llvm-bc" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductCard.bc",
+    "object" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductCard.o",
+    "swift-dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductCard.swiftdeps",
+    "swiftmodule" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductCard~partial.swiftmodule"
+  },
+  "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Views/Main/HomeView.swift" : {
+    "const-values" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/HomeView.swiftconstvalues",
+    "dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/HomeView.d",
+    "diagnostics" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/HomeView.dia",
+    "index-unit-output-path" : "/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/HomeView.o",
+    "llvm-bc" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/HomeView.bc",
+    "object" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/HomeView.o",
+    "swift-dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/HomeView.swiftdeps",
+    "swiftmodule" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/HomeView~partial.swiftmodule"
+  },
+  "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Views/Main/MainTabView.swift" : {
+    "const-values" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/MainTabView.swiftconstvalues",
+    "dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/MainTabView.d",
+    "diagnostics" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/MainTabView.dia",
+    "index-unit-output-path" : "/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/MainTabView.o",
+    "llvm-bc" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/MainTabView.bc",
+    "object" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/MainTabView.o",
+    "swift-dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/MainTabView.swiftdeps",
+    "swiftmodule" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/MainTabView~partial.swiftmodule"
+  },
+  "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Views/Main/ProfileView.swift" : {
+    "const-values" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProfileView.swiftconstvalues",
+    "dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProfileView.d",
+    "diagnostics" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProfileView.dia",
+    "index-unit-output-path" : "/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProfileView.o",
+    "llvm-bc" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProfileView.bc",
+    "object" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProfileView.o",
+    "swift-dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProfileView.swiftdeps",
+    "swiftmodule" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProfileView~partial.swiftmodule"
+  },
+  "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Views/Main/SellView.swift" : {
+    "const-values" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/SellView.swiftconstvalues",
+    "dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/SellView.d",
+    "diagnostics" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/SellView.dia",
+    "index-unit-output-path" : "/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/SellView.o",
+    "llvm-bc" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/SellView.bc",
+    "object" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/SellView.o",
+    "swift-dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/SellView.swiftdeps",
+    "swiftmodule" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/SellView~partial.swiftmodule"
+  },
+  "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Views/Products/ProductDetailView.swift" : {
+    "const-values" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductDetailView.swiftconstvalues",
+    "dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductDetailView.d",
+    "diagnostics" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductDetailView.dia",
+    "index-unit-output-path" : "/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductDetailView.o",
+    "llvm-bc" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductDetailView.bc",
+    "object" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductDetailView.o",
+    "swift-dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductDetailView.swiftdeps",
+    "swiftmodule" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductDetailView~partial.swiftmodule"
+  },
+  "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  }
+}

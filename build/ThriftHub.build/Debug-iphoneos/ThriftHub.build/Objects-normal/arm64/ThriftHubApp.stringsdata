@@ -1,0 +1,24 @@
+{
+  "source": "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/ThriftHubApp.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "ThriftHub",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 112
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sustainable Fashion for Everyone",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 118
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,160 @@
+{
+  "source": "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Views/Authentication/LoginView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "ThriftHub",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 26
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sustainable Thrifting in Nepal",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 30
+        }
+      },
+      {
+        "comment": "",
+        "key": "Email",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 51
+        }
+      },
+      {
+        "comment": "",
+        "key": "khadkarohan263@gmail.com",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 54
+        }
+      },
+      {
+        "comment": "",
+        "key": "Password",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 69
+        }
+      },
+      {
+        "comment": "",
+        "key": "Your password",
+        "location": {
+          "startingColumn": 51,
+          "startingLine": 74
+        }
+      },
+      {
+        "comment": "",
+        "key": "Your password",
+        "location": {
+          "startingColumn": 53,
+          "startingLine": 81
+        }
+      },
+      {
+        "comment": "",
+        "key": "Forgot password?",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 109
+        }
+      },
+      {
+        "comment": "",
+        "key": "Log In",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 120
+        }
+      },
+      {
+        "comment": "",
+        "key": "OR",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 140
+        }
+      },
+      {
+        "comment": "",
+        "key": "Create an Account",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 156
+        }
+      },
+      {
+        "comment": "",
+        "key": "Create Account",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 198
+        }
+      },
+      {
+        "comment": "",
+        "key": "Create Account",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 223
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reset Password",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 298
+        }
+      },
+      {
+        "comment": "",
+        "key": "Enter your email address and we'll send you a link to reset your password.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 302
+        }
+      },
+      {
+        "comment": "",
+        "key": "If your email is registered with us, you'll receive a password reset link shortly.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 344
+        }
+      },
+      {
+        "comment": "",
+        "key": "Email",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 309
+        }
+      },
+      {
+        "comment": "",
+        "key": "user@gmail.com",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 312
+        }
+      },
+      {
+        "comment": "",
+        "key": "Send Reset Link",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 330
+        }
+      }
+    ]
+  },
+  "version": 1
+}

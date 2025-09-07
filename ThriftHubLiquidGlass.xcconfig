@@ -1,0 +1,3 @@
+// Configuration settings for Liquid Glass
+INFOPLIST_KEY_UIDesignRequiresCompatibility = NO
+NSPhotoLibraryUsageDescription = ThriftHub needs access to your photos to let you upload product images.

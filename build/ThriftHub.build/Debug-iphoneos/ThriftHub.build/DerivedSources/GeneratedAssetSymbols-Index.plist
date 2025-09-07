@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>colors</key>
+	<array>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACColorNameThriftAccentColor</string>
+			<key>relativePath</key>
+			<string>./ThriftAccentColor.colorset</string>
+			<key>swiftSymbol</key>
+			<string>thriftAccent</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACColorNameThriftBackgroundColor</string>
+			<key>relativePath</key>
+			<string>./ThriftBackgroundColor.colorset</string>
+			<key>swiftSymbol</key>
+			<string>thriftBackground</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACColorNameThriftPrimaryColor</string>
+			<key>relativePath</key>
+			<string>./ThriftPrimaryColor.colorset</string>
+			<key>swiftSymbol</key>
+			<string>thriftPrimary</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACColorNameThriftSecondaryColor</string>
+			<key>relativePath</key>
+			<string>./ThriftSecondaryColor.colorset</string>
+			<key>swiftSymbol</key>
+			<string>thriftSecondary</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACColorNameThriftTextColor</string>
+			<key>relativePath</key>
+			<string>./ThriftTextColor.colorset</string>
+			<key>swiftSymbol</key>
+			<string>thriftText</string>
+		</dict>
+	</array>
+	<key>images</key>
+	<array/>
+	<key>symbols</key>
+	<array/>
+</dict>
+</plist>

@@ -1,0 +1,18 @@
+"/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Utilities/AnimationExtensions.swift":
+  object: "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/AnimationExtensions.o"
+  swift-dependencies: "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/AnimationExtensions.swiftdeps"
+  const-values: "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/AnimationExtensions.swiftconstvalues"
+  diagnostics: "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/AnimationExtensions.dia"
+  dependencies: "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/AnimationExtensions.d"
+"/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Services/ProductService.swift":
+  swift-dependencies: "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductService.swiftdeps"
+  dependencies: "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductService.d"
+  const-values: "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductService.swiftconstvalues"
+  diagnostics: "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductService.dia"
+  object: "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/ProductService.o"
+"/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/ThriftHub/Models/User.swift":
+  dependencies: "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/User.d"
+  swift-dependencies: "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/User.swiftdeps"
+  object: "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/User.o"
+  diagnostics: "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/User.dia"
+  const-values: "/Users/rohankhadka/Desktop/My Project/Thrift/ThriftHub/build/ThriftHub.build/Debug-iphoneos/ThriftHub.build/Objects-normal/arm64/User.swiftconstvalues"
